@@ -121,7 +121,7 @@ def user_stats(df):
     print('-'*40)
 
 
-def main():
+def main() -> None::
     while True:
         city, month, day = get_filters()
         df = load_data(city, month, day)
